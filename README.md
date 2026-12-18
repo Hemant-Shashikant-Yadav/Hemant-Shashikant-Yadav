@@ -10,7 +10,6 @@ I build software end to end, from the UI to the APIs behind it, and use AI to mo
 ## 🔭 Featured Projects
 - **[LLM Hallucination Mitigation](https://github.com/Hemant-Shashikant-Yadav/LLM-Hallucination)**: defense-in-depth pipeline on a single local 3B model (semantic-entropy triage, evidence-gated NLI-RAG, sandboxed code verification). GSM8K 84% → 91% on Qwen2.5-3B. *Python · FastAPI · Ollama · PyTorch*
 - **[Real-Time Fraud Detection](https://github.com/Hemant-Shashikant-Yadav/Fraud-detection)**: payment fraud scoring and decision engine, 2.6 ms median latency on CPU, with streaming features, graph neighbourhoods and TreeSHAP explanations. *Python · PyTorch · Streamlit · SQLite*
-- **[dp-automation](https://github.com/Hemant-Shashikant-Yadav/dp-automation)**: team task-tracking platform with task assignment, auto-scheduling, timers and Kanban boards. *Next.js · MongoDB · Vercel*
 
 ---
 
@@ -20,7 +19,7 @@ I build software end to end, from the UI to the APIs behind it, and use AI to mo
 - **Full Stack Engineer Intern @ Zensar Technologies** (Jan – Jul 2025)
   - AI-assisted security-review PoC (Angular + Flask) running SAST, DAST, SCA and threat modelling in parallel from a repo link
 - **Front End Developer Intern @ Display Promotion** (Jun 2024 – Jan 2025)
-  - Internal task-tracking platform and client web/mobile apps
+  - Internal task-tracking platform (task assignment, auto-scheduling, timers, Kanban boards) and client web/mobile apps
 
 ---
 
