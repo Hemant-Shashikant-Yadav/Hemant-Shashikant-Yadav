@@ -1,68 +1,63 @@
-# 👋 Hi, I’m Hemant Shashikant Yadav
+# 👋 Hi, I'm Hemant Shashikant Yadav
 
-🚀 **Full Stack Developer | AI/ML Enthusiast | DevOps & MLOps Learner**  
-📍 Maharashtra, India  
+🚀 **Senior Software Engineer · Full-Stack & Applied AI**
+📍 Pune, India
 
-I’m a software developer focused on **building real-world, production-oriented systems**, not just demo projects.  
-I work across **frontend, backend, automation testing, and applied AI**, with a strong emphasis on **clean architecture, scalability, and industry best practices**.
-
----
-
-## 🧠 What I Actually Do
-- 🧩 Build **full-stack web applications** using modern frontend and backend frameworks  
-- 🤖 Develop **AI/ML solutions** with Python, deep learning, and model deployment pipelines  
-- ⚙️ Work with **automation testing** (Playwright – JavaScript & C#)  
-- ☁️ Learn and apply **DevOps, MLOps and Docker**  
-- 📐 Focus on **system design, code quality, and long-term maintainability**
+I build software end to end, from the UI to the APIs behind it, and use AI to move faster without cutting corners. At work that means sign-up and onboarding journeys, where race conditions, stale state and rollout safety decide whether real users get through. Outside work I build applied-AI systems.
 
 ---
 
-## 🏢 Professional Experience
-- 🏗 **Full Stack Developer Intern @ Zensar Technologies**  
-  - Worked with **React, Vue.js, Next.js and testing frameworks**
-  - Exposure to **enterprise-grade development workflows**
-  - Hands-on experience with **real production codebases**
+## 🔭 Featured Projects
+- **[LLM Hallucination Mitigation](https://github.com/Hemant-Shashikant-Yadav/LLM-Hallucination)**: defense-in-depth pipeline on a single local 3B model (semantic-entropy triage, evidence-gated NLI-RAG, sandboxed code verification). GSM8K 84% → 91% on Qwen2.5-3B. *Python · FastAPI · Ollama · PyTorch*
+- **[Real-Time Fraud Detection](https://github.com/Hemant-Shashikant-Yadav/Fraud-detection)**: payment fraud scoring and decision engine, 2.6 ms median latency on CPU, with streaming features, graph neighbourhoods and TreeSHAP explanations. *Python · PyTorch · Streamlit · SQLite*
+- **[dp-automation](https://github.com/Hemant-Shashikant-Yadav/dp-automation)**: team task-tracking platform with task assignment, auto-scheduling, timers and Kanban boards. *Next.js · MongoDB · Vercel*
 
 ---
 
-## 🔭 Current Focus
-- Advanced **Full Stack Development** (Angular / React + .NET Core / Node.js)
-- **DevOps & MLOps** (Docker, CI/CD, deployment pipelines)
-- **Generative AI & LLM-based applications**
-- **System Design & DSA** for product-based companies
+## 🏢 Experience
+- **Senior Software Engineer @ Zensar Technologies** (Aug 2026 – present; Software Engineer Trainee Aug 2025 – Jul 2026)
+  - Full-stack on an enterprise client's multi-brand platform: onboarding journeys, design-system migration, production debugging
+- **Full Stack Engineer Intern @ Zensar Technologies** (Jan – Jul 2025)
+  - AI-assisted security-review PoC (Angular + Flask) running SAST, DAST, SCA and threat modelling in parallel from a repo link
+- **Front End Developer Intern @ Display Promotion** (Jun 2024 – Jan 2025)
+  - Internal task-tracking platform and client web/mobile apps
 
 ---
 
 ## 🧰 Tech Stack
 
-### 💻 Programming & Core
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+### 💻 Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### 🌐 Web
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232A.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-%2335495E.svg?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 ### 🧠 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-### ⚙️ Tools & Platforms
+### ⚙️ Tools
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white)
 
 ---
 
 ## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemant-shashikant-yadav/?originalSubdomain=in)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hs.ydv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemantsyadav/)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/HemantShYadav)
 [![Linktree](https://img.shields.io/badge/Linktree-ffffff.svg?logo=Linktree)](https://linktr.ee/hemant.shashikant.yadav)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hs.ydv)
